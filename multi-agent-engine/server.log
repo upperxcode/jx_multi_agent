@@ -1,0 +1,42 @@
+[1;33mModo: DEBUG[0m
+[0;34mIniciando Servidor API...[0m
+INFO:     Will watch for changes in these directories: ['/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [1529415] using StatReload
+[93m[WARN] [AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[94mIniciando Servidor API em http://0.0.0.0:8000...[0m
+INFO:     Started server process [1529481]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[93m[WARN] [AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[90m[INFO] Notas técnicas de bibliotecas externas foram suprimidas para limpeza do terminal.[0m
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           MULTI-AGENT ENGINE - INITIALIZING...           ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+[92m[INFO] Carregando configurações...[0m
+[92m[INFO] Configurando LLM (ollama)...[0m
+[94mLLM ollama pronto.[0m
+[92m[INFO] Configurando Memória (mem0)...[0m
+[94mMemória mem0 pronta.[0m
+[92m[INFO] Carregando Ferramentas...[0m
+[94mFerramentas carregadas.[0m
+[92m[INFO] Montando Orquestrador...[0m
+[94mOrquestrador pronto.[0m
+[94mSistema pronto para operação.[0m
+INFO:     127.0.0.1:44426 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <codellama:latest> Resposta em 1.85s (0 chars)[0m
+INFO:     127.0.0.1:40772 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <qwen2.5-coder:1.5b> Resposta em 2.22s (69 chars)[0m
+[92m[INFO] ✨ [Ollama] Completion Final (69 chars): 'total = sum(numbers)\n    count = len(numbers)\n    avg = total / count'[0m
+INFO:     127.0.0.1:40774 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <stable-code:latest> Resposta em 1.50s (1 chars)[0m
+INFO:     127.0.0.1:40776 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <mistral-nemo:latest> Resposta em 7.58s (70 chars)[0m
+[92m[INFO] ✨ [Ollama] Completion Final (69 chars): 'Certifique-se de que seu código funcione para todos os casos válidos.'[0m
+INFO:     127.0.0.1:38750 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <phi4-mini:latest> Resposta em 3.57s (73 chars)[0m
+[92m[INFO] ✨ [Ollama] Completion Final (72 chars): 'O código faltante deve preencher a lacuna no trecho de código fornecido.'[0m
+INFO:     127.0.0.1:38756 - "POST /completions HTTP/1.1" 200 OK
+[96m[DEBUG] ⚡ [Ollama] <llama3.2:1b> Resposta em 1.41s (1 chars)[0m
+INFO:     127.0.0.1:38766 - "POST /completions HTTP/1.1" 200 OK
+./run, linha 113: 1529415 Morto                      $CMD

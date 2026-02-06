@@ -1,0 +1,227 @@
+Collecting langchain-core>=0.3.0
+  Using cached langchain_core-1.2.8-py3-none-any.whl.metadata (3.7 kB)
+Collecting langchain>=0.3.0
+  Using cached langchain-1.2.8-py3-none-any.whl.metadata (5.0 kB)
+Collecting langgraph>=0.2.0
+  Using cached langgraph-1.0.7-py3-none-any.whl.metadata (7.4 kB)
+Collecting pydantic
+  Using cached pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Collecting jsonpatch<2.0.0,>=1.33.0 (from langchain-core>=0.3.0)
+  Using cached jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Collecting langsmith<1.0.0,>=0.3.45 (from langchain-core>=0.3.0)
+  Using cached langsmith-0.6.8-py3-none-any.whl.metadata (15 kB)
+Collecting packaging>=23.2.0 (from langchain-core>=0.3.0)
+  Using cached packaging-26.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pyyaml<7.0.0,>=5.3.0 (from langchain-core>=0.3.0)
+  Using cached pyyaml-6.0.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting tenacity!=8.4.0,<10.0.0,>=8.1.0 (from langchain-core>=0.3.0)
+  Using cached tenacity-9.1.2-py3-none-any.whl.metadata (1.2 kB)
+Collecting typing-extensions<5.0.0,>=4.7.0 (from langchain-core>=0.3.0)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting uuid-utils<1.0,>=0.12.0 (from langchain-core>=0.3.0)
+  Using cached uuid_utils-0.14.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+Collecting annotated-types>=0.6.0 (from pydantic)
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic)
+  Using cached pydantic_core-2.41.5-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic)
+  Using cached typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting jsonpointer>=1.9 (from jsonpatch<2.0.0,>=1.33.0->langchain-core>=0.3.0)
+  Using cached jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+Collecting httpx<1,>=0.23.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting orjson>=3.9.14 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached orjson-3.11.7-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (41 kB)
+Collecting requests-toolbelt>=1.0.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Collecting requests>=2.0.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting xxhash>=3.0.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached xxhash-3.6.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Collecting zstandard>=0.23.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached zstandard-0.25.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting anyio (from httpx<1,>=0.23.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached anyio-4.12.1-py3-none-any.whl.metadata (4.3 kB)
+Collecting certifi (from httpx<1,>=0.23.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached certifi-2026.1.4-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx<1,>=0.23.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting langgraph-checkpoint<5.0.0,>=2.1.0 (from langgraph>=0.2.0)
+  Using cached langgraph_checkpoint-4.0.0-py3-none-any.whl.metadata (4.9 kB)
+Collecting langgraph-prebuilt<1.1.0,>=1.0.7 (from langgraph>=0.2.0)
+  Using cached langgraph_prebuilt-1.0.7-py3-none-any.whl.metadata (5.2 kB)
+Collecting langgraph-sdk<0.4.0,>=0.3.0 (from langgraph>=0.2.0)
+  Using cached langgraph_sdk-0.3.3-py3-none-any.whl.metadata (1.6 kB)
+Collecting ormsgpack>=1.12.0 (from langgraph-checkpoint<5.0.0,>=2.1.0->langgraph>=0.2.0)
+  Using cached ormsgpack-1.12.2-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.2 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached charset_normalizer-3.4.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (37 kB)
+Collecting urllib3<3,>=1.21.1 (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.3.0)
+  Using cached urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+Using cached langchain_core-1.2.8-py3-none-any.whl (495 kB)
+Using cached pydantic-2.12.5-py3-none-any.whl (463 kB)
+Using cached pydantic_core-2.41.5-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+Using cached jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Using cached langsmith-0.6.8-py3-none-any.whl (319 kB)
+Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Using cached pyyaml-6.0.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (794 kB)
+Using cached tenacity-9.1.2-py3-none-any.whl (28 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached uuid_utils-0.14.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (341 kB)
+Using cached langchain-1.2.8-py3-none-any.whl (108 kB)
+Using cached langgraph-1.0.7-py3-none-any.whl (157 kB)
+Using cached langgraph_checkpoint-4.0.0-py3-none-any.whl (46 kB)
+Using cached langgraph_prebuilt-1.0.7-py3-none-any.whl (35 kB)
+Using cached langgraph_sdk-0.3.3-py3-none-any.whl (67 kB)
+Using cached annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Using cached jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+Using cached orjson-3.11.7-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (133 kB)
+Using cached ormsgpack-1.12.2-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (212 kB)
+Using cached packaging-26.0-py3-none-any.whl (74 kB)
+Using cached requests-2.32.5-py3-none-any.whl (64 kB)
+Using cached charset_normalizer-3.4.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (152 kB)
+Using cached idna-3.11-py3-none-any.whl (71 kB)
+Using cached urllib3-2.6.3-py3-none-any.whl (131 kB)
+Using cached certifi-2026.1.4-py3-none-any.whl (152 kB)
+Using cached requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Using cached typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Using cached xxhash-3.6.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (194 kB)
+Using cached zstandard-0.25.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (5.6 MB)
+Using cached anyio-4.12.1-py3-none-any.whl (113 kB)
+Installing collected packages: zstandard, xxhash, uuid-utils, urllib3, typing-extensions, tenacity, pyyaml, packaging, ormsgpack, orjson, jsonpointer, idna, h11, charset_normalizer, certifi, annotated-types, typing-inspection, requests, pydantic-core, jsonpatch, httpcore, anyio, requests-toolbelt, pydantic, httpx, langsmith, langgraph-sdk, langchain-core, langgraph-checkpoint, langgraph-prebuilt, langgraph, langchain
+  Attempting uninstall: zstandard
+    Found existing installation: zstandard 0.25.0
+    Uninstalling zstandard-0.25.0:
+      Successfully uninstalled zstandard-0.25.0
+  Attempting uninstall: xxhash
+    Found existing installation: xxhash 3.6.0
+    Uninstalling xxhash-3.6.0:
+      Successfully uninstalled xxhash-3.6.0
+  Attempting uninstall: uuid-utils
+    Found existing installation: uuid_utils 0.14.0
+    Uninstalling uuid_utils-0.14.0:
+      Successfully uninstalled uuid_utils-0.14.0
+  Attempting uninstall: urllib3
+    Found existing installation: urllib3 2.6.3
+    Uninstalling urllib3-2.6.3:
+      Successfully uninstalled urllib3-2.6.3
+  Attempting uninstall: typing-extensions
+    Found existing installation: typing_extensions 4.15.0
+    Uninstalling typing_extensions-4.15.0:
+      Successfully uninstalled typing_extensions-4.15.0
+  Attempting uninstall: tenacity
+    Found existing installation: tenacity 9.1.2
+    Uninstalling tenacity-9.1.2:
+      Successfully uninstalled tenacity-9.1.2
+  Attempting uninstall: pyyaml
+    Found existing installation: PyYAML 6.0.3
+    Uninstalling PyYAML-6.0.3:
+      Successfully uninstalled PyYAML-6.0.3
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.0
+    Uninstalling packaging-26.0:
+      Successfully uninstalled packaging-26.0
+  Attempting uninstall: ormsgpack
+    Found existing installation: ormsgpack 1.12.2
+    Uninstalling ormsgpack-1.12.2:
+      Successfully uninstalled ormsgpack-1.12.2
+  Attempting uninstall: orjson
+    Found existing installation: orjson 3.11.7
+    Uninstalling orjson-3.11.7:
+      Successfully uninstalled orjson-3.11.7
+  Attempting uninstall: jsonpointer
+    Found existing installation: jsonpointer 3.0.0
+    Uninstalling jsonpointer-3.0.0:
+      Successfully uninstalled jsonpointer-3.0.0
+  Attempting uninstall: idna
+    Found existing installation: idna 3.11
+    Uninstalling idna-3.11:
+      Successfully uninstalled idna-3.11
+  Attempting uninstall: h11
+    Found existing installation: h11 0.16.0
+    Uninstalling h11-0.16.0:
+      Successfully uninstalled h11-0.16.0
+  Attempting uninstall: charset_normalizer
+    Found existing installation: charset-normalizer 3.4.4
+    Uninstalling charset-normalizer-3.4.4:
+      Successfully uninstalled charset-normalizer-3.4.4
+  Attempting uninstall: certifi
+    Found existing installation: certifi 2026.1.4
+    Uninstalling certifi-2026.1.4:
+      Successfully uninstalled certifi-2026.1.4
+  Attempting uninstall: annotated-types
+    Found existing installation: annotated-types 0.7.0
+    Uninstalling annotated-types-0.7.0:
+      Successfully uninstalled annotated-types-0.7.0
+  Attempting uninstall: typing-inspection
+    Found existing installation: typing-inspection 0.4.2
+    Uninstalling typing-inspection-0.4.2:
+      Successfully uninstalled typing-inspection-0.4.2
+  Attempting uninstall: requests
+    Found existing installation: requests 2.32.5
+    Uninstalling requests-2.32.5:
+      Successfully uninstalled requests-2.32.5
+  Attempting uninstall: pydantic-core
+    Found existing installation: pydantic_core 2.41.5
+    Uninstalling pydantic_core-2.41.5:
+      Successfully uninstalled pydantic_core-2.41.5
+  Attempting uninstall: jsonpatch
+    Found existing installation: jsonpatch 1.33
+    Uninstalling jsonpatch-1.33:
+      Successfully uninstalled jsonpatch-1.33
+  Attempting uninstall: httpcore
+    Found existing installation: httpcore 1.0.9
+    Uninstalling httpcore-1.0.9:
+      Successfully uninstalled httpcore-1.0.9
+  Attempting uninstall: anyio
+    Found existing installation: anyio 4.12.1
+    Uninstalling anyio-4.12.1:
+      Successfully uninstalled anyio-4.12.1
+  Attempting uninstall: requests-toolbelt
+    Found existing installation: requests-toolbelt 1.0.0
+    Uninstalling requests-toolbelt-1.0.0:
+      Successfully uninstalled requests-toolbelt-1.0.0
+  Attempting uninstall: pydantic
+    Found existing installation: pydantic 2.12.5
+    Uninstalling pydantic-2.12.5:
+      Successfully uninstalled pydantic-2.12.5
+  Attempting uninstall: httpx
+    Found existing installation: httpx 0.28.1
+    Uninstalling httpx-0.28.1:
+      Successfully uninstalled httpx-0.28.1
+  Attempting uninstall: langsmith
+    Found existing installation: langsmith 0.6.8
+    Uninstalling langsmith-0.6.8:
+      Successfully uninstalled langsmith-0.6.8
+  Attempting uninstall: langgraph-sdk
+    Found existing installation: langgraph-sdk 0.3.3
+    Uninstalling langgraph-sdk-0.3.3:
+      Successfully uninstalled langgraph-sdk-0.3.3
+  Attempting uninstall: langchain-core
+    Found existing installation: langchain-core 1.2.8
+    Uninstalling langchain-core-1.2.8:
+      Successfully uninstalled langchain-core-1.2.8
+  Attempting uninstall: langgraph-checkpoint
+    Found existing installation: langgraph-checkpoint 4.0.0
+    Uninstalling langgraph-checkpoint-4.0.0:
+      Successfully uninstalled langgraph-checkpoint-4.0.0
+  Attempting uninstall: langgraph-prebuilt
+    Found existing installation: langgraph-prebuilt 1.0.7
+    Uninstalling langgraph-prebuilt-1.0.7:
+      Successfully uninstalled langgraph-prebuilt-1.0.7
+  Attempting uninstall: langgraph
+    Found existing installation: langgraph 1.0.7
+    Uninstalling langgraph-1.0.7:
+      Successfully uninstalled langgraph-1.0.7
+  Attempting uninstall: langchain
+    Found existing installation: langchain 1.2.8
+    Uninstalling langchain-1.2.8:
+      Successfully uninstalled langchain-1.2.8
+
+Successfully installed annotated-types-0.7.0 anyio-4.12.1 certifi-2026.1.4 charset_normalizer-3.4.4 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.11 jsonpatch-1.33 jsonpointer-3.0.0 langchain-1.2.8 langchain-core-1.2.8 langgraph-1.0.7 langgraph-checkpoint-4.0.0 langgraph-prebuilt-1.0.7 langgraph-sdk-0.3.3 langsmith-0.6.8 orjson-3.11.7 ormsgpack-1.12.2 packaging-26.0 pydantic-2.12.5 pydantic-core-2.41.5 pyyaml-6.0.3 requests-2.32.5 requests-toolbelt-1.0.0 tenacity-9.1.2 typing-extensions-4.15.0 typing-inspection-0.4.2 urllib3-2.6.3 uuid-utils-0.14.0 xxhash-3.6.0 zstandard-0.25.0

@@ -1,0 +1,289 @@
+[0;32mModo: RELEASE[0m
+[0;34mIniciando Servidor API...[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Uvicorn running on http://0.0.0.0:9004 (Press CTRL+C to quit)
+INFO:     Started parent process [703105]
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+[*] Iniciando Servidor em http://0.0.0.0:9004 (Debug: False)
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [703186]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... INFO:     Started server process [703185]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [703184]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [703183]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+INFO:     127.0.0.1:48574 - "POST /chat HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/src/main.py", line 126, in chat
+    response = await agent_manager.execute_request(request.user_id, request.prompt, agent_def)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/src/app/agent_manager.py", line 38, in execute_request
+    memories = await self.memory.search(query=prompt, user_id=user_id)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/src/infra/memory/mem0_adapter.py", line 13, in search
+    return self.client.search(query, user_id=user_id, limit=limit)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/mem0/memory/main.py", line 842, in search
+    original_memories = future_memories.result()
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/mem0/memory/main.py", line 956, in _search_vector_store
+    memories = self.vector_store.search(query=query, vectors=embeddings, limit=limit, filters=filters)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/mem0/vector_stores/qdrant.py", line 176, in search
+    hits = self.client.query_points(
+        collection_name=self.collection_name,
+    ...<2 lines>...
+        limit=limit,
+    )
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/qdrant_client.py", line 423, in query_points
+    return self._client.query_points(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        collection_name=collection_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/qdrant_local.py", line 417, in query_points
+    return collection.query_points(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        query=query,
+        ^^^^^^^^^^^^
+    ...<7 lines>...
+        with_vectors=with_vectors,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/local_collection.py", line 745, in query_points
+    scored_points = self._query_collection(
+        query=query,
+    ...<6 lines>...
+        score_threshold=score_threshold,
+    )
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/local_collection.py", line 912, in _query_collection
+    return self.search(
+           ~~~~~~~~~~~^
+        query_vector=(using, query.nearest),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        score_threshold=score_threshold,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/local_collection.py", line 586, in search
+    scores = calculate_distance(query_vector, vectors, distance)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/distances.py", line 152, in calculate_distance
+    return cosine_similarity(query, vectors)
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/distances.py", line 94, in cosine_similarity
+    return np.dot(vectors, query)
+           ~~~~~~^^^^^^^^^^^^^^^^
+ValueError: shapes (0,1536) and (768,) not aligned: 1536 (dim 1) != 768 (dim 0)
+./run, linha 110: 703105 Morto                      $CMD

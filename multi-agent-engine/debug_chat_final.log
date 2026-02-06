@@ -1,0 +1,320 @@
+[0;32mModo: RELEASE[0m
+[0;34mIniciando Servidor API...[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Uvicorn running on http://0.0.0.0:9004 (Press CTRL+C to quit)
+INFO:     Started parent process [707163]
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+[*] Iniciando Servidor em http://0.0.0.0:9004 (Debug: False)
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m Expecting value: line 1 column 1 (char 0)
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [707245]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [707244]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [707243]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [707246]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+INFO:     127.0.0.1:36934 - "POST /chat HTTP/1.1" 200 OK
+INFO:     Received SIGHUP, restarting processes.
+INFO:     Terminated child process [707243]
+INFO:     Waiting for child process [707243]
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:166: UserWarning: resource_tracker: process died unexpectedly, relaunching.  Some resources might leak.
+  warnings.warn('resource_tracker: process died unexpectedly, '
+INFO:     Waiting for child process [707244]
+INFO:     Waiting for child process [707245]
+INFO:     Waiting for child process [707246]
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... 
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [760709]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... /home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+INFO:     Started server process [760710]
+INFO:     Waiting for application startup.
+[92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...         ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... INFO:     Application startup complete.
+[93m[AVISO][0m
+    [91mErro:[0m disk I/O error
+    [93mMotivo:[0m Mem0 falhou (provavelmente falta de chaves).
+    [92mFallback:[0m Ativando 'InMemoryMemoryProvider'.
+
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [760712]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... INFO:     Started server process [760711]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):

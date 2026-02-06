@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Agent Engine API</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #3b82f6;
+        --primary-glow: rgba(59, 130, 246, 0.5);
+        --bg: #0b0f1a;
+        --card-bg: rgba(30, 41, 59, 0.7);
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: rgba(51, 65, 85, 0.5);
+        --accent: #a855f7;
+        --success: #22c55e;
+        --warning: #f59e0b;
+        --danger: #ef4444;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg);
+        background-image: 
+            radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.1) 0px, transparent 50%),
+            radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.1) 0px, transparent 50%);
+        color: var(--text);
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 60px 20px;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 80px;
+        position: relative;
+      }
+
+      h1 {
+        font-size: 4rem;
+        background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin: 0;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        filter: drop-shadow(0 0 20px rgba(96, 165, 250, 0.3));
+      }
+
+      .subtitle {
+        color: var(--text-muted);
+        font-size: 1.25rem;
+        margin-top: 15px;
+        font-weight: 400;
+      }
+
+      .card {
+        background: var(--card-bg);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 40px;
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+
+      .card:hover {
+        border-color: rgba(96, 165, 250, 0.4);
+      }
+
+      .method {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .get { background: rgba(34, 197, 94, 0.15); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.3); }
+      .post { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+
+      h2 { margin-top: 0; font-size: 1.8rem; font-weight: 700; color: #fff; }
+      h3 { font-size: 1.2rem; color: var(--text-muted); margin-top: 30px; margin-bottom: 15px; }
+
+      code {
+        background: rgba(15, 23, 42, 0.8);
+        padding: 3px 8px;
+        border-radius: 6px;
+        color: #60a5fa;
+        font-family: 'Fira Code', monospace;
+        font-size: 0.9rem;
+        border: 1px solid var(--border);
+      }
+
+      pre {
+        background: #070a13;
+        padding: 24px;
+        border-radius: 12px;
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        font-family: 'Fira Code', monospace;
+        font-size: 0.9rem;
+        color: #94a3b8;
+      }
+
+      /* Playground Styles */
+      .playground-section {
+          margin-top: 40px;
+          padding-top: 30px;
+          border-top: 1px solid var(--border);
+      }
+
+      .pg-grid {
+          display: grid;
+          grid-template-columns: 1.2fr 1fr 1fr;
+          gap: 20px;
+          margin-bottom: 30px;
+      }
+
+      .pg-col { display: flex; flex-direction: column; gap: 10px; }
+
+      .pg-label {
+          font-size: 0.75rem;
+          font-weight: 700;
+          color: var(--text-muted);
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          display: flex;
+          align-items: center;
+          gap: 6px;
+      }
+
+      .pg-toggle {
+          width: 14px;
+          height: 14px;
+          cursor: pointer;
+          accent-color: var(--primary);
+      }
+
+      .pg-input, .pg-select, .pg-textarea {
+          background: rgba(15, 23, 42, 0.9);
+          border: 1px solid var(--border);
+          border-radius: 10px;
+          color: #fff;
+          padding: 12px;
+          font-family: 'Inter', sans-serif;
+          font-size: 0.9rem;
+          outline: none;
+          transition: border-color 0.2s, box-shadow 0.2s;
+      }
+
+      .pg-textarea {
+          font-family: 'Fira Code', monospace;
+          resize: none;
+          height: 300px;
+      }
+
+      .pg-input:focus, .pg-select:focus, .pg-textarea:focus {
+          border-color: var(--primary);
+          box-shadow: 0 0 0 3px var(--primary-glow);
+      }
+
+      .pg-form-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+      }
+
+      .btn-primary {
+          background: linear-gradient(135deg, var(--primary) 0%, #2563eb 100%);
+          color: white;
+          border: none;
+          padding: 14px 28px;
+          border-radius: 12px;
+          cursor: pointer;
+          font-weight: 700;
+          font-size: 1rem;
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+          display: inline-flex;
+          align-items: center;
+          gap: 10px;
+      }
+
+      .btn-primary:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5);
+      }
+
+      .btn-primary:disabled {
+          opacity: 0.6;
+          cursor: not-allowed;
+          transform: none;
+      }
+
+      .output-panel {
+          background: #000;
+          border-radius: 12px;
+          border: 1px solid #1e293b;
+          height: 300px;
+          overflow-y: auto;
+          padding: 20px;
+          font-family: 'Fira Code', monospace;
+          font-size: 0.9rem;
+          white-space: pre-wrap;
+          color: #e2e8f0;
+          position: relative;
+      }
+
+      .streaming-pulse {
+          display: inline-block;
+          width: 8px;
+          height: 16px;
+          background-color: var(--primary);
+          margin-left: 4px;
+          animation: pulse 1s infinite;
+          vertical-align: middle;
+      }
+
+      @keyframes pulse {
+          0% { opacity: 1; }
+          50% { opacity: 0; }
+          100% { opacity: 1; }
+      }
+
+      /* Chat Bubbles */
+      .chat-area {
+          background: #070a13;
+          border-radius: 12px;
+          height: 400px;
+          overflow-y: auto;
+          padding: 20px;
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          border: 1px solid var(--border);
+      }
+
+      .bubble {
+          max-width: 80%;
+          padding: 12px 18px;
+          border-radius: 18px;
+          font-size: 0.95rem;
+          line-height: 1.5;
+      }
+
+      .bubble.user {
+          align-self: flex-end;
+          background: var(--primary);
+          color: white;
+          border-bottom-right-radius: 4px;
+      }
+
+      .bubble.ai {
+          align-self: flex-start;
+          background: var(--card-bg);
+          color: #fff;
+          border-bottom-left-radius: 4px;
+          border: 1px solid var(--border);
+      }
+
+      .bubble.ai.streaming { font-style: italic; color: var(--text-muted); }
+
+      footer {
+        text-align: center;
+        color: var(--text-muted);
+        margin-top: 80px;
+        padding-bottom: 40px;
+        font-size: 0.9rem;
+      }
+
+      canvas#waves {
+          position: fixed;
+          top: 0; left: 0;
+          z-index: -1;
+          opacity: 0.3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Multi-Agent Engine</h1>
+        <p class="subtitle">Orquestração Inteligente & Autocompletação Adaptativa</p>
+      </header>
+
+      <!-- SEÇÃO INFILL -->
+      <div class="card" id="infill-section">
+        <span class="method post">POST</span> <code>/completions</code>
+        <h2>Playground de Infill (FIM)</h2>
+        <p>Preenchimento automático de código usando Fill-in-the-Middle adaptativo.</p>
+
+        <div class="playground-section">
+            <div class="pg-grid">
+                <!-- COL 1: CONTEXT (PREFIX + SUFFIX) -->
+                <div class="pg-col">
+                   <div class="pg-label">1. Prefixo</div>
+                   <textarea id="prefix-in" class="pg-textarea" style="height:140px;" spellcheck="false">def create_database_connection():
+    """Inicializa a conexão com o banco de dados"""
+    db_url = "postgresql://user:pass@localhost:5432/mydb"</textarea>
+                   
+                   <div class="pg-label" style="margin-top:10px;">2. Sufixo</div>
+                   <textarea id="suffix-in" class="pg-textarea" style="height:140px;" spellcheck="false">
+    return engine.connect()</textarea>
+                </div>
+                <!-- COL 3: PARAMS -->
+                <div class="pg-col">
+                    <div class="pg-label">3. Parâmetros</div>
+                    <div class="pg-input-group" style="display:flex; flex-direction:column; gap:12px;">
+                        <div class="pg-form-grid">
+                            <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">Provider</label>
+                                <select id="inf-provider" class="pg-select" onchange="updateModels('inf')">
+                                    <option value="Ollama">Ollama</option>
+                                    <option value="Mistral">Mistral</option>
+                                    <option value="OpenAI">OpenAI</option>
+                                </select>
+                            </div>
+                            <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">Modelo</label>
+                                <select id="inf-model" class="pg-select">
+                                    <option value="codegemma:2b">codegemma:2b</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pg-form-grid">
+                            <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">
+                                    <input type="checkbox" id="chk-temp" class="pg-toggle" checked> Temperature
+                                </label>
+                                <input id="inf-temp" type="number" step="0.1" value="0.2" class="pg-input">
+                            </div>
+                            <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">
+                                    <input type="checkbox" id="chk-tokens" class="pg-toggle" checked> Max Tokens
+                                </label>
+                                <input id="inf-tokens" type="number" value="64" class="pg-input">
+                            </div>
+                        </div>
+
+                        <div class="pg-form-grid">
+                            <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">
+                                    <input type="checkbox" id="chk-top-p" class="pg-toggle" checked> Top P
+                                </label>
+                                <input id="inf-top-p" type="number" step="0.05" value="0.95" class="pg-input">
+                            </div>
+                             <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">
+                                    <input type="checkbox" id="chk-ctx" class="pg-toggle" checked> Contexto (num_ctx)
+                                </label>
+                                <input id="inf-ctx" type="number" value="4096" class="pg-input">
+                            </div>
+                        </div>
+
+                        <div class="pg-col">
+                            <label class="pg-label" style="font-size:0.6rem">
+                                <input type="checkbox" id="chk-stop" class="pg-toggle" checked> Stop Tokens (csv)
+                            </label>
+                            <input id="inf-stop" type="text" value="}, \n\n" class="pg-input" placeholder="ex: }, \n\n">
+                        </div>
+
+                        <div class="pg-col">
+                            <label class="pg-label" style="font-size:0.6rem">
+                                <input type="checkbox" id="chk-lang" class="pg-toggle" checked> Linguagem
+                            </label>
+                            <input id="inf-lang" type="text" value="python" class="pg-input">
+                        </div>
+
+                        <div class="pg-col">
+                            <label class="pg-label" style="font-size:0.6rem">
+                                <input type="checkbox" id="inf-rm-comments" class="pg-toggle"> Remover Comentários (Post-Proc)
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <!-- COL 4: OUTPUT -->
+                <div class="pg-col">
+                    <div class="pg-label">4. Resultado</div>
+                    <div id="inf-output" class="output-panel">Pronto para gerar...</div>
+                </div>
+            </div>
+            
+            <div style="text-align: right;">
+                <button onclick="runInfill()" id="btn-infill" class="btn-primary">
+                    <span>⚡ Executar Infill</span>
+                </button>
+            </div>
+        </div>
+      </div>
+
+      <!-- SEÇÃO CHAT -->
+      <div class="card" id="chat-section">
+        <span class="method post">POST</span> <code>/chat</code>
+        <h2>Playground de Agentes (Chat)</h2>
+        <p>Interaja com agentes especializados e orquestradores em tempo real.</p>
+
+        <div class="playground-section">
+            <div style="display: grid; grid-template-columns: 350px 1fr; gap: 30px;">
+                <!-- SIDEBAR PARAMS -->
+                <div class="pg-col">
+                    <div class="pg-label">Configurações do Chat</div>
+                    <div style="display: flex; flex-direction:column; gap:15px; margin-top:10px;">
+                        <div class="pg-col">
+                            <label class="pg-label" style="font-size:0.6rem">Agente Inicial</label>
+                            <select id="chat-agent" class="pg-select">
+                                <option value="tech_lead">Tech Lead (Orquestrador)</option>
+                                <option value="coder">Coder (Python Expert)</option>
+                                <option value="reviewer">Reviewer</option>
+                            </select>
+                        </div>
+                        <div class="pg-col">
+                                <label class="pg-label" style="font-size:0.6rem">Modelo (LLM)</label>
+                                <select id="chat-model" class="pg-select">
+                                    <option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option>
+                                </select>
+                        </div>
+                        <div class="pg-col">
+                            <label class="pg-label" style="font-size:0.6rem">User ID (Memória)</label>
+                            <input id="chat-user" type="text" value="admin_playground" class="pg-input">
+                        </div>
+                        <div class="pg-col" style="margin-top: 20px;">
+                             <div class="pg-label">Mensagem Prompt</div>
+                             <textarea id="chat-prompt" class="pg-input" style="height: 120px; resize:none;" placeholder="Digite sua pergunta aqui..."></textarea>
+                        </div>
+                        <button onclick="runChat()" id="btn-chat" class="btn-primary" style="width: 100%;">
+                            <span>💬 Enviar Mensagem</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CHAT DISPLAY -->
+                <div class="pg-col">
+                    <div class="pg-label">Histórico de Diálogo</div>
+                    <div id="chat-history" class="chat-area">
+                        <div class="bubble ai">Olá! Eu sou o Tech Lead da Multi-Agent Engine. Como posso ajudar com seu código hoje?</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>Multi-Agent Engine v1.1 • Architecture by Advanced Agentic Coding Team • 2026</p>
+      </footer>
+    </div>
+
+    <script shadow="true">
+        // 📥 BUSCAR MODELOS OLLAMA AO CARREGAR
+        async function fetchModels() {
+            try {
+                const response = await fetch('/completions/models/ollama');
+                const data = await response.json();
+                if (data.models && data.models.length > 0) {
+                    const sorted = data.models.sort((a,b) => a.name.localeCompare(b.name));
+                    
+                    const infSelect = document.getElementById('inf-model');
+                    const chatSelect = document.getElementById('chat-model');
+                    
+                    // Limpa mas mantém um padrão seguro caso queira
+                    infSelect.innerHTML = "";
+                    chatSelect.innerHTML = "";
+
+                    sorted.forEach(m => {
+                        const optInf = new Option(m.name, m.name);
+                        const optChat = new Option(m.name, m.name);
+                        infSelect.add(optInf);
+                        chatSelect.add(optChat);
+                    });
+
+                    // Seleciona favoritos se existirem
+                    const bestForInfill = sorted.find(m => m.name.includes('qwen') || m.name.includes('gemma'));
+                    if (bestForInfill) infSelect.value = bestForInfill.name;
+                }
+            } catch(e) {
+                console.warn("Could not fetch models from local Ollama proxy", e);
+            }
+        }
+
+        function updateModels(type) {
+            // Se mudar de provider, poderíamos carregar sugestões fixas
+            // Por enquanto focamos no Ollama que é o local dinâmico
+        }
+
+        // ⚡ RUN INFILL
+        async function runInfill() {
+            const btn = document.getElementById('btn-infill');
+            const output = document.getElementById('inf-output');
+            
+            output.innerHTML = "Gerando código... <span class='streaming-pulse'></span>";
+            btn.disabled = true;
+            
+            try {
+                const config = {};
+                if (document.getElementById('chk-temp').checked) config.temperature = parseFloat(document.getElementById('inf-temp').value);
+                if (document.getElementById('chk-tokens').checked) config.max_tokens = parseInt(document.getElementById('inf-tokens').value);
+                if (document.getElementById('chk-top-p').checked) config.top_p = parseFloat(document.getElementById('inf-top-p').value);
+                if (document.getElementById('chk-ctx').checked) config.num_ctx = parseInt(document.getElementById('inf-ctx').value);
+                if (document.getElementById('inf-rm-comments').checked) config.remove_comments = true;
+                config.discovery_report = true; // Sempre queremos ver no playground
+                if (document.getElementById('chk-stop').checked) {
+                    config.stop = document.getElementById('inf-stop').value.split(',').map(s => s.trim()).filter(s => s);
+                }
+
+                const payload = {
+                    prefix: document.getElementById('prefix-in').value,
+                    suffix: document.getElementById('suffix-in').value,
+                    provider: document.getElementById('inf-provider').value,
+                    config: {
+                        ...config,
+                        model: document.getElementById('inf-model').value
+                    }
+                };
+
+                if (document.getElementById('chk-lang').checked) {
+                    payload.language = document.getElementById('inf-lang').value;
+                }
+
+                const response = await fetch('/completions', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+                output.innerText = ""; // Limpa o "Gerando..."
+
+                while (true) {
+                    const { value, done } = await reader.read();
+                    if (done) break;
+                    const chunk = decoder.decode(value, { stream: true });
+                    output.innerText += chunk;
+                    output.scrollTop = output.scrollHeight;
+                }
+            } catch (err) {
+                output.innerHTML = "<span style='color:var(--danger)'>❌ Erro: " + err.message + "</span>";
+            } finally {
+                btn.disabled = false;
+            }
+        }
+
+        // 💬 RUN CHAT
+        async function runChat() {
+            const btn = document.getElementById('btn-chat');
+            const promptInput = document.getElementById('chat-prompt');
+            const history = document.getElementById('chat-history');
+            const prompt = promptInput.value.trim();
+
+            if (!prompt) return;
+
+            // Add User Bubble
+            const userBubble = document.createElement('div');
+            userBubble.className = 'bubble user';
+            userBubble.innerText = prompt;
+            history.appendChild(userBubble);
+            promptInput.value = "";
+            history.scrollTop = history.scrollHeight;
+
+            // Add AI Placeholder Bubble
+            const aiBubble = document.createElement('div');
+            aiBubble.className = 'bubble ai streaming';
+            aiBubble.innerHTML = "Pensando... <span class='streaming-pulse'></span>";
+            history.appendChild(aiBubble);
+            btn.disabled = true;
+
+            try {
+                const payload = {
+                    user_id: document.getElementById('chat-user').value,
+                    prompt: prompt,
+                    agent_id: document.getElementById('chat-agent').value
+                };
+
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await response.json();
+                aiBubble.classList.remove('streaming');
+                aiBubble.innerText = data.output || "Sem resposta do agente.";
+                
+            } catch (err) {
+                aiBubble.innerHTML = "<span style='color:var(--danger)'>❌ Erro ao conectar com agente.</span>";
+            } finally {
+                btn.disabled = false;
+                history.scrollTop = history.scrollHeight;
+            }
+        }
+
+        window.onload = fetchModels;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+2026-02-04 16:41:50,829 [INFO] JxLogs: BANNER: MULTI-AGENT ENGINE - INITIALIZING...
+2026-02-04 16:41:51,902 [INFO] JxLogs: Configurando LLM (ollama)...
+2026-02-04 16:41:51,903 [INFO] JxLogs: [LOG] LLM ollama pronto.
+2026-02-04 16:41:51,963 [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-02-04 16:41:51,964 [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fd9f3177b60>
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: send_request_headers.complete
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: send_request_body.complete
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 04 Feb 2026 19:41:51 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-02-04 16:41:51,964 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-04 16:41:51,964 [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+2026-02-04 16:41:51,965 [DEBUG] httpcore.http11: receive_response_body.complete
+2026-02-04 16:41:51,965 [DEBUG] httpcore.http11: response_closed.started
+2026-02-04 16:41:51,965 [DEBUG] httpcore.http11: response_closed.complete
+2026-02-04 16:41:51,980 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 16:41:51,992 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 16:41:51,993 [INFO] mem0.vector_stores.qdrant: Inserting 1 vectors into collection mem0migrations
+2026-02-04 16:41:52,009 [INFO] JxLogs: Sistema pronto para operação.
+2026-02-04 16:41:52,010 [DEBUG] asyncio: Using selector: EpollSelector
+2026-02-04 16:41:52,016 [INFO] JxLogs: BANNER: MULTI-AGENT ENGINE - INITIALIZING...
+2026-02-04 16:41:52,017 [INFO] JxLogs: Configurando LLM (ollama)...
+2026-02-04 16:41:52,017 [INFO] JxLogs: [LOG] LLM ollama pronto.
+2026-02-04 16:41:52,019 [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-02-04 16:41:52,019 [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fd9f267b250>
+2026-02-04 16:41:52,019 [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: send_request_headers.complete
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: send_request_body.complete
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 04 Feb 2026 19:41:52 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-02-04 16:41:52,020 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: receive_response_body.complete
+2026-02-04 16:41:52,020 [DEBUG] httpcore.http11: response_closed.started
+2026-02-04 16:41:52,021 [DEBUG] httpcore.http11: response_closed.complete
+2026-02-04 16:41:52,030 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 16:41:52,042 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 16:41:52,042 [INFO] mem0.vector_stores.qdrant: Inserting 1 vectors into collection mem0migrations
+2026-02-04 16:41:52,054 [INFO] JxLogs: Sistema pronto para operação.

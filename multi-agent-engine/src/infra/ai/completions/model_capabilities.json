@@ -1,0 +1,191 @@
+{
+  "ollama_models": {
+    "codellama:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion']",
+      "stop_tokens": [
+        "[INST]",
+        "[/INST]",
+        "<<SYS>>",
+        "<</SYS>>"
+      ],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "qwen2.5-coder:1.5b": {
+      "capacity": "RAW_FIM",
+      "dialect": "GEMMA/QWEN (FIM)",
+      "signature": "['completion', 'tools', 'insert']",
+      "stop_tokens": [],
+      "fim_tokens": {
+        "pre": "<|fim_prefix|>",
+        "suf": "<|fim_suffix|>",
+        "mid": "<|fim_middle|>"
+      },
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "stable-code:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion']",
+      "stop_tokens": [
+        "<|im_start|>",
+        "<|im_end|>"
+      ],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "mistral-nemo:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "MISTRAL/CODESTRAL (FIM)",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [
+        "[INST]",
+        "[/INST]"
+      ],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "phi4-mini:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "llama3.2:1b": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "codestral:latest": {
+      "capacity": "NATIVE_INSERT",
+      "dialect": "MISTRAL/CODESTRAL (FIM)",
+      "signature": "['completion', 'insert']",
+      "stop_tokens": [
+        "[INST]",
+        "[/INST]",
+        "[MIDDLE]",
+        "[SUFFIX]"
+      ],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "deepseek-coder:1.3b": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "DEEPSEEK (FIM)",
+      "signature": "['completion']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "codegemma:2b": {
+      "capacity": "RAW_FIM",
+      "dialect": "GEMMA/QWEN (FIM)",
+      "signature": "['completion', 'insert']",
+      "stop_tokens": [
+        "<|fim_suffix|>",
+        "<|fim_middle|>",
+        "<|file_separator|>"
+      ],
+      "fim_tokens": {
+        "pre": "<|fim_prefix|>",
+        "suf": "<|fim_suffix|>",
+        "mid": "<|fim_middle|>"
+      },
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "qwen2.5-coder:7b": {
+      "capacity": "RAW_FIM",
+      "dialect": "GEMMA/QWEN (FIM)",
+      "signature": "['completion', 'tools', 'insert']",
+      "stop_tokens": [],
+      "fim_tokens": {
+        "pre": "<|fim_prefix|>",
+        "suf": "<|fim_suffix|>",
+        "mid": "<|fim_middle|>"
+      },
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "granite3.3:2b": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "functiongemma:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GEMMA/QWEN (FIM)",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "jgmolinawork/gpt5.2-lite:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [
+        "<|eot_id|>"
+      ],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "glm-4.7-flash:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools', 'thinking']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:18:59"
+    },
+    "slekrem/gpt-oss-claude-code-32k:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools', 'thinking']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:19:00"
+    },
+    "granite4:latest": {
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "GENERIC",
+      "signature": "['completion', 'tools']",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "fim_order": "pre_suf_mid",
+      "last_updated": "2026-02-06 01:19:00"
+    },
+    "default": {
+      "model_name": "default",
+      "capacity": "FALLBACK_COMPLETION",
+      "dialect": "CHAT",
+      "stop_tokens": [],
+      "fim_tokens": null,
+      "context_length": 4096,
+      "last_updated": "2026-02-06T02:23:32.903309"
+    }
+  }
+}

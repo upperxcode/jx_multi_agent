@@ -1,0 +1,53 @@
+2026-02-04 19:06:40,852 [INFO] JxLogs: BANNER: MULTI-AGENT ENGINE - INITIALIZING...
+2026-02-04 19:06:41,954 [INFO] JxLogs: Configurando LLM (ollama)...
+2026-02-04 19:06:41,955 [INFO] JxLogs: [LOG] LLM ollama pronto.
+2026-02-04 19:06:41,955 [INFO] JxLogs: Configurando Memória (mem0)...
+2026-02-04 19:06:42,016 [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-02-04 19:06:42,016 [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7f5b48d77b60>
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: send_request_headers.complete
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: send_request_body.complete
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+2026-02-04 19:06:42,016 [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 04 Feb 2026 22:06:42 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-02-04 19:06:42,017 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-04 19:06:42,017 [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+2026-02-04 19:06:42,017 [DEBUG] httpcore.http11: receive_response_body.complete
+2026-02-04 19:06:42,017 [DEBUG] httpcore.http11: response_closed.started
+2026-02-04 19:06:42,017 [DEBUG] httpcore.http11: response_closed.complete
+2026-02-04 19:06:42,033 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:06:42,045 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:06:42,045 [INFO] mem0.vector_stores.qdrant: Inserting 1 vectors into collection mem0migrations
+2026-02-04 19:06:42,058 [INFO] JxLogs: [LOG] Memória mem0 pronta.
+2026-02-04 19:06:42,058 [INFO] JxLogs: Carregando Ferramentas...
+2026-02-04 19:06:42,058 [INFO] JxLogs: [LOG] Ferramentas carregadas.
+2026-02-04 19:06:42,058 [INFO] JxLogs: Montando Orquestrador...
+2026-02-04 19:06:42,062 [INFO] JxLogs: [LOG] Orquestrador pronto.
+2026-02-04 19:06:42,062 [INFO] JxLogs: Sistema pronto para operação.
+2026-02-04 19:06:42,064 [DEBUG] asyncio: Using selector: EpollSelector
+2026-02-04 19:06:42,066 [INFO] JxLogs: BANNER: MULTI-AGENT ENGINE - INITIALIZING...
+2026-02-04 19:06:42,067 [INFO] JxLogs: Configurando LLM (ollama)...
+2026-02-04 19:06:42,067 [INFO] JxLogs: [LOG] LLM ollama pronto.
+2026-02-04 19:06:42,067 [INFO] JxLogs: Configurando Memória (mem0)...
+2026-02-04 19:06:42,070 [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-02-04 19:06:42,070 [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7f5b4826b250>
+2026-02-04 19:06:42,070 [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+2026-02-04 19:06:42,070 [DEBUG] httpcore.http11: send_request_headers.complete
+2026-02-04 19:06:42,070 [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+2026-02-04 19:06:42,070 [DEBUG] httpcore.http11: send_request_body.complete
+2026-02-04 19:06:42,070 [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+2026-02-04 19:06:42,071 [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 04 Feb 2026 22:06:42 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-02-04 19:06:42,071 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-04 19:06:42,071 [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+2026-02-04 19:06:42,071 [DEBUG] httpcore.http11: receive_response_body.complete
+2026-02-04 19:06:42,071 [DEBUG] httpcore.http11: response_closed.started
+2026-02-04 19:06:42,071 [DEBUG] httpcore.http11: response_closed.complete
+2026-02-04 19:06:42,081 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:06:42,093 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:06:42,093 [INFO] mem0.vector_stores.qdrant: Inserting 1 vectors into collection mem0migrations
+2026-02-04 19:06:42,101 [INFO] JxLogs: [LOG] Memória mem0 pronta.
+2026-02-04 19:06:42,101 [INFO] JxLogs: Carregando Ferramentas...
+2026-02-04 19:06:42,101 [INFO] JxLogs: [LOG] Ferramentas carregadas.
+2026-02-04 19:06:42,101 [INFO] JxLogs: Montando Orquestrador...
+2026-02-04 19:06:42,105 [INFO] JxLogs: [LOG] Orquestrador pronto.
+2026-02-04 19:06:42,105 [INFO] JxLogs: Sistema pronto para operação.

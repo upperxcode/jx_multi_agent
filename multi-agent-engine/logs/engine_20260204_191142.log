@@ -1,0 +1,26 @@
+2026-02-04 19:11:42,612 [INFO] JxLogs: BANNER: MULTI-AGENT ENGINE - INITIALIZING...
+2026-02-04 19:11:44,098 [INFO] JxLogs: Configurando LLM (ollama)...
+2026-02-04 19:11:44,098 [INFO] JxLogs: [LOG] LLM ollama pronto.
+2026-02-04 19:11:44,098 [INFO] JxLogs: Configurando Memória (mem0)...
+2026-02-04 19:11:44,171 [DEBUG] httpcore.connection: connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-02-04 19:11:44,171 [DEBUG] httpcore.connection: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fe6e66d38c0>
+2026-02-04 19:11:44,171 [DEBUG] httpcore.http11: send_request_headers.started request=<Request [b'GET']>
+2026-02-04 19:11:44,171 [DEBUG] httpcore.http11: send_request_headers.complete
+2026-02-04 19:11:44,171 [DEBUG] httpcore.http11: send_request_body.started request=<Request [b'GET']>
+2026-02-04 19:11:44,171 [DEBUG] httpcore.http11: send_request_body.complete
+2026-02-04 19:11:44,171 [DEBUG] httpcore.http11: receive_response_headers.started request=<Request [b'GET']>
+2026-02-04 19:11:44,174 [DEBUG] httpcore.http11: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Wed, 04 Feb 2026 22:11:44 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-02-04 19:11:44,174 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-04 19:11:44,174 [DEBUG] httpcore.http11: receive_response_body.started request=<Request [b'GET']>
+2026-02-04 19:11:44,174 [DEBUG] httpcore.http11: receive_response_body.complete
+2026-02-04 19:11:44,174 [DEBUG] httpcore.http11: response_closed.started
+2026-02-04 19:11:44,174 [DEBUG] httpcore.http11: response_closed.complete
+2026-02-04 19:11:44,187 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:11:44,199 [DEBUG] mem0.vector_stores.qdrant: Skipping payload index creation for local Qdrant (not supported)
+2026-02-04 19:11:44,200 [INFO] mem0.vector_stores.qdrant: Inserting 1 vectors into collection mem0migrations
+2026-02-04 19:11:44,212 [INFO] JxLogs: [LOG] Memória mem0 pronta.
+2026-02-04 19:11:44,213 [INFO] JxLogs: Carregando Ferramentas...
+2026-02-04 19:11:44,213 [INFO] JxLogs: [LOG] Ferramentas carregadas.
+2026-02-04 19:11:44,213 [INFO] JxLogs: Montando Orquestrador...
+2026-02-04 19:11:44,216 [INFO] JxLogs: [LOG] Orquestrador pronto.
+2026-02-04 19:11:44,216 [INFO] JxLogs: Sistema pronto para operação.

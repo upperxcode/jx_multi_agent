@@ -1,0 +1,43 @@
+[0;32mModo: RELEASE[0m
+[0;34mIniciando Servidor API...[0m
+[93m[AVISO EXTERNO] Google SDK: Usando tipos depreciados no Python 3.14. (Aguardando atualização da lib)[0m
+[93m[AVISO EXTERNO] LangChain: Usando Pydantic V1 (Legado) no Python 3.14. (Aguardando atualização da lib)[0m
+
+[94m┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓[0m
+[94m┃        🚀 MULTI-AGENT ENGINE - INITIALIZING...       ┃[0m
+[94m┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛[0m
+
+[*] Configurando LLM (ollama)... [92m[OK][0m
+[*] Configurando Memória (mem0)... [92m[OK][0m
+[*] Carregando Ferramentas... [92m[OK][0m
+[*] Montando Orquestrador... [92m[OK][0m
+
+[92m✔ Sistema pronto para operação.[0m
+
+[*] Iniciando Servidor em http://0.0.0.0:9003 (Debug: False)
+Traceback (most recent call last):
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/src/main.py", line 167, in <module>
+    main()
+    ~~~~^^
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/src/main.py", line 164, in main
+    uvicorn.run("src.main:app", host=host, port=port, workers=4)
+    ^^^^^^^
+NameError: name 'uvicorn' is not defined
+/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/backoff/_decorator.py:201: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  if asyncio.iscoroutinefunction(target):
+<sys>:0: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f7917d434c0>
+Exception ignored while calling deallocator <function QdrantClient.__del__ at 0x7f7918a87ed0>:
+Traceback (most recent call last):
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/qdrant_client.py", line 169, in __del__
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/qdrant_client.py", line 178, in close
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/qdrant_local.py", line 85, in close
+ImportError: sys.meta_path is None, Python is likely shutting down
+<sys>:0: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/qdrant/.lock' mode='r+' encoding='UTF-8'>
+Exception ignored while calling deallocator <function QdrantClient.__del__ at 0x7f7918a87ed0>:
+Traceback (most recent call last):
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/qdrant_client.py", line 169, in __del__
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/qdrant_client.py", line 178, in close
+  File "/home/data/aux/dev/projetos/python/ai/multi_agent/multi-agent-engine/venv/lib/python3.14/site-packages/qdrant_client/local/qdrant_local.py", line 85, in close
+ImportError: sys.meta_path is None, Python is likely shutting down
+<sys>:0: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/john/.mem0/migrations_qdrant/.lock' mode='r+' encoding='UTF-8'>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=3, family=2, type=1, proto=6, laddr=('127.0.0.1', 41670), raddr=('127.0.0.1', 11434)>

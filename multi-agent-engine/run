@@ -1,0 +1,136 @@
+#!/bin/bash
+
+# Cores para o output
+GREEN='\033[0;32m'
+BLUE='\033[0;34m'
+YELLOW='\033[1;33m'
+RED='\033[0;31m'
+CYAN='\033[0;36m'
+ORANGE='\033[0;38m'
+PURPLE='\033[0;35m'
+NC='\033[0m' # No Color
+
+# Nome do projeto e diretório do ambiente virtual
+PROJECT_DIR="multi-agent-engine"
+VENV_PATH="./venv/bin/activate"
+
+function show_help() {
+    echo -e "${BLUE}Multi-Agent Engine Runner${NC}"
+    echo ""
+    echo "Uso: ./run [opção] [modo]"
+    echo ""
+    echo "Opções:"
+    echo "  -i, --interactive  Abre o menu interativo"
+    echo "  debug              Roda com loglevel DEBUG e reload automático (se aplicável)"
+    echo "  release            Roda em modo otimizado/produção"
+    echo ""
+    echo "Modos:"
+    echo "  server             Inicia o servidor FastAPI"
+    echo "  cli                Inicia a interface de linha de comando interativa"
+    echo "  test               Executa os testes unitários"
+    echo "  demo               Inicia a demonstração do motor (Supervisor + Multi-Agente)"
+    echo ""
+    echo "Exemplos:"
+    echo "  ./run -i"
+    echo "  ./run debug server"
+    echo "  ./run test"
+}
+
+function show_interactive_menu() {
+    echo -e "${BLUE}=== Multi-Agent Engine: Menu Interativo ===${NC}"
+    echo -e "${RED} 1) Iniciar Servidor (Debug)${NC}"
+    echo -e "${GREEN} 2) Iniciar Servidor (Release)${NC}"
+    echo -e "${RED} 3) Iniciar CLI (Debug)${NC}"
+    echo -e "${GREEN} 4) Iniciar CLI (Release)${NC}"
+    echo -e "${YELLOW} 5) Rodar Testes${NC}"
+    echo -e "${PURPLE} 6) Rodar Demonstração (Multi-Agente)${NC}"
+    echo -e "${CYAN} q) Sair${NC}"
+    echo ""
+    read -p "Escolha uma opção: " choice
+
+    case $choice in
+        1) $0 debug server ;;
+        2) $0 release server ;;
+        3) $0 debug cli ;;
+        4) $0 release cli ;;
+        5) $0 test ;;
+        6) $0 demo ;;
+        q) exit 0 ;;
+        *) echo -e "${RED}Opção inválida${NC}"; show_interactive_menu ;;
+    esac
+    exit 0
+}
+
+if [[ "$1" == "-i" || "$1" == "--interactive" ]]; then
+    show_interactive_menu
+fi
+
+# Verifica se o ambiente virtual existe
+if [ ! -f "$VENV_PATH" ]; then
+    echo -e "${RED}Erro: Ambiente virtual não encontrado em $VENV_PATH${NC}"
+    echo "Por favor, execute a instalação primeiro."
+    exit 1
+fi
+
+# Ativa o venv
+source "$VENV_PATH"
+
+# Garante que o diretório atual está no PYTHONPATH para as importações do src funcionarem
+export PYTHONPATH=$PYTHONPATH:$(pwd)
+
+# Define variáveis de ambiente baseadas na opção
+OPTION=$1
+MODO=$2
+
+case $OPTION in
+    debug)
+        export LOG_LEVEL="DEBUG"
+        export ENV="development"
+        echo -e "${YELLOW}Modo: DEBUG${NC}"
+        ;;
+    release)
+        export LOG_LEVEL="INFO"
+        export ENV="production"
+        echo -e "${GREEN}Modo: RELEASE${NC}"
+        ;;
+    test)
+        echo -e "${BLUE}Executando Testes...${NC}"
+        pytest
+        exit 0
+        ;;
+    demo)
+        echo -e "${BLUE}Iniciando Demonstração do Motor (Supervisor + Multi-Agente)...${NC}"
+        python demo_engine.py
+        exit 0
+        ;;
+    *)
+        show_help
+        exit 1
+        ;;
+esac
+
+# Executa o modo solicitado
+case $MODO in
+    server)
+        echo -e "${BLUE}Iniciando Servidor API...${NC}"
+        
+        CMD="python src/main.py --mode server"
+        if [ "$OPTION" == "debug" ]; then
+            CMD="$CMD --debug"
+        fi
+        
+        # Passa argumentos extras (ex: -p 9000 --host 127.0.0.1)
+        CMD="$CMD ${@:3}"
+        
+        $CMD
+        ;;
+    cli)
+        echo -e "${BLUE}Iniciando Interface CLI...${NC}"
+        python src/main.py --mode cli
+        ;;
+    *)
+        echo -e "${RED}Erro: Modo '$MODO' inválido.${NC}"
+        show_help
+        exit 1
+        ;;
+esac
